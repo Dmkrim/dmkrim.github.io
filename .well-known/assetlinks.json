@@ -27,5 +27,17 @@
         "B6:BD:DE:D3:2B:D7:17:1C:80:2A:2D:1F:62:A1:0D:DB:0E:A1:C4:59:FB:D0:96:CA:43:29:46:94:FD:88:0C:65"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hiprogress.problemsolver",
+      "sha256_cert_fingerprints": [
+        "FD:72:99:F2:20:E0:1B:87:21:A3:4E:C5:D1:2B:08:62:DC:C3:EF:C4:63:CE:1A:C7:86:73:2C:D2:6A:E7:7A:5B"
+      ]
+    }
   }
 ]
