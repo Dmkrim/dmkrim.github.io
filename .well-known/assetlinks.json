@@ -36,7 +36,8 @@
       "namespace": "android_app",
       "package_name": "com.hiprogress.problemsolver",
       "sha256_cert_fingerprints": [
-        "FD:72:99:F2:20:E0:1B:87:21:A3:4E:C5:D1:2B:08:62:DC:C3:EF:C4:63:CE:1A:C7:86:73:2C:D2:6A:E7:7A:5B"
+        "FD:72:99:F2:20:E0:1B:87:21:A3:4E:C5:D1:2B:08:62:DC:C3:EF:C4:63:CE:1A:C7:86:73:2C:D2:6A:E7:7A:5B",
+        "FD:CD:1A:B6:64:87:5E:9C:8B:3C:29:9E:8E:2D:A2:B0:05:DA:30:92:3A:3A:A6:AE:CA:E4:FE:EF:75:16:45:25"
       ]
     }
   }
