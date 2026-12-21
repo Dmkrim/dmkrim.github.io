@@ -41,4 +41,15 @@
       ]
     }
   }
+  {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.hiprogress.buzzwordbingo",
+    "sha256_cert_fingerprints": [
+      "5F:F2:A2:47:CD:CB:A1:D4:27:EA:6A:B8:C4:5E:6B:50:7F:69:D0:C8:E9:FF:99:F6:34:3E:E5:7F:7A:B8:30:C1",
+      "73:BF:6F:26:45:CF:A2:A6:10:BD:29:C8:82:D4:B1:45:D6:43:9D:FC:14:F9:6C:BF:E4:7D:98:81:72:78:C6:9B"
+    ]
+  }
+}
 ]
