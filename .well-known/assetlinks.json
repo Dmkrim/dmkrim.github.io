@@ -53,5 +53,17 @@
         "73:BF:6F:26:45:CF:A2:A6:10:BD:29:C8:82:D4:B1:45:D6:43:9D:FC:14:F9:6C:BF:E4:7D:98:81:72:78:C6:9B"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hiprogress.opportunitymatch",
+      "sha256_cert_fingerprints": [
+        "8E:7A:0D:F2:66:97:AC:6B:85:2E:26:36:73:BA:81:FF:6C:58:64:9C:59:75:A3:B7:CA:3C:5A:AF:94:4C:1E:FA"
+      ]
+    }
   }
 ]
