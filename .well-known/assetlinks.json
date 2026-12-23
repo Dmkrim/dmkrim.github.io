@@ -65,5 +65,17 @@
         "8E:7A:0D:F2:66:97:AC:6B:85:2E:26:36:73:BA:81:FF:6C:58:64:9C:59:75:A3:B7:CA:3C:5A:AF:94:4C:1E:FA"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hiprogress.priceandpour",
+      "sha256_cert_fingerprints": [
+        "43:C4:D0:37:25:DE:52:4A:BD:07:20:8D:F4:7B:B2:87:EF:03:CC:54:DF:28:24:24:28:C7:59:5D:0F:79:02:5C"
+      ]
+    }
   }
 ]
