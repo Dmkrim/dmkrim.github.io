@@ -27,5 +27,43 @@
         "B6:BD:DE:D3:2B:D7:17:1C:80:2A:2D:1F:62:A1:0D:DB:0E:A1:C4:59:FB:D0:96:CA:43:29:46:94:FD:88:0C:65"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hiprogress.problemsolver",
+      "sha256_cert_fingerprints": [
+        "FD:72:99:F2:20:E0:1B:87:21:A3:4E:C5:D1:2B:08:62:DC:C3:EF:C4:63:CE:1A:C7:86:73:2C:D2:6A:E7:7A:5B",
+        "FD:CD:1A:B6:64:87:5E:9C:8B:3C:29:9E:8E:2D:A2:B0:05:DA:30:92:3A:3A:A6:AE:CA:E4:FE:EF:75:16:45:25"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hiprogress.buzzwordbingo",
+      "sha256_cert_fingerprints": [
+        "5F:F2:A2:47:CD:CB:A1:D4:27:EA:6A:B8:C4:5E:6B:50:7F:69:D0:C8:E9:FF:99:F6:34:3E:E5:7F:7A:B8:30:C1",
+        "73:BF:6F:26:45:CF:A2:A6:10:BD:29:C8:82:D4:B1:45:D6:43:9D:FC:14:F9:6C:BF:E4:7D:98:81:72:78:C6:9B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hiprogress.opportunitymatch",
+      "sha256_cert_fingerprints": [
+        "8E:7A:0D:F2:66:97:AC:6B:85:2E:26:36:73:BA:81:FF:6C:58:64:9C:59:75:A3:B7:CA:3C:5A:AF:94:4C:1E:FA"
+      ]
+    }
   }
 ]
