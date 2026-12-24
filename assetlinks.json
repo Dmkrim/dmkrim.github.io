@@ -74,7 +74,8 @@
       "namespace": "android_app",
       "package_name": "com.hiprogress.priceandpour",
       "sha256_cert_fingerprints": [
-        "43:C4:D0:37:25:DE:52:4A:BD:07:20:8D:F4:7B:B2:87:EF:03:CC:54:DF:28:24:24:28:C7:59:5D:0F:79:02:5C"
+        "43:C4:D0:37:25:DE:52:4A:BD:07:20:8D:F4:7B:B2:87:EF:03:CC:54:DF:28:24:24:28:C7:59:5D:0F:79:02:5C",
+        "D9:18:6E:73:B0:44:7E:83:97:46:24:47:D0:D2:B7:14:22:03:EB:4E:81:6D:10:1A:C2:B4:4E:F1:85:BE:70:E6"
       ]
     }
   }
