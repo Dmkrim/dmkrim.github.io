@@ -78,5 +78,18 @@
         "D9:18:6E:73:B0:44:7E:83:97:46:24:47:D0:D2:B7:14:22:03:EB:4E:81:6D:10:1A:C2:B4:4E:F1:85:BE:70:E6"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hiprogress.shoprivals",
+      "sha256_cert_fingerprints": [
+        "53:3D:C1:76:66:1B:F1:67:E5:21:9C:A8:0C:21:59:C4:53:18:26:C8:4A:A8:9B:AD:FA:E3:7E:F4:3D:38:9E:CB",
+        "0D:F1:9A:12:D8:AB:28:6E:3F:6E:4A:46:1A:42:BF:E1:D1:76:4E:C3:D3:E6:CA:34:86:A0:1A:7C:E0:2C:6B:F1"
+      ]
+    }
   }
 ]
